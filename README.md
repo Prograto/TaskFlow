@@ -1,6 +1,28 @@
 # TaskFlow - Team Task Manager
 
-TaskFlow is a full-stack team task manager for planning projects, assigning work, tracking progress, and receiving real-time alerts. It combines a FastAPI backend, MongoDB persistence, Redis-backed caching, and a React + Vite frontend with JWT auth, drag-and-drop task management, and theme modes.
+TaskFlow is a full-stack team task manager designed for planning projects, assigning work, tracking progress, and receiving real-time alerts.
+
+## 🛠 Tech Stack
+* **Backend:** FastAPI (Python)
+* **Database:** MongoDB
+* **Caching:** Redis
+* **Frontend:** React + Vite
+* **Authentication:** JWT (JSON Web Tokens)
+
+## 🚀 Key Features
+* **Project Planning:** Centralized tools for project organization and delegation.
+* **UI/UX:** Intuitive drag-and-drop task management.
+* **Alerts:** Receive updates on project progress in real-time.
+* **Customization:** Built-in light/dark theme modes.
+
+---
+
+## 🔗 Live Application
+* **Frontend:** [TaskFlow App](https://task-flow-xi-three.vercel.app/)
+* **Backend API:** [TaskFlow Backend](https://taskflow-zjdf.onrender.com)
+
+> **⚠️ Performance Note:**
+> The backend is hosted on a free Render tier. If the server is in a "cold start" state, please allow **approximately one minute** for the initial request to load.
 
 ## About Project
 
